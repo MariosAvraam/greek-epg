@@ -1,0 +1,522 @@
+﻿provider_channel,provider_epg_id,guide_source,guide_channel_id,match_type
+GR: ANT SPORT 1 ᴿᴬᵂ,,,,NO GUIDE FOUND
+GR: ANT SPORT 2 ᴿᴬᵂ,,,,NO GUIDE FOUND
+GR: ANT SPORT 3 ᴿᴬᵂ,,,,NO GUIDE FOUND
+GR: NOVA SPORTS PRIME ᴿᴬᵂ,novasportsprime.gr,gr1,Novasports.Prime.gr,exact
+GR: NOVA SPORTS START ᴿᴬᵂ,,gr1,Novasports.Start.gr,exact
+GR: NOVA SPORTS NEWS ᴿᴬᵂ,,gr1,Novasports.News.gr,exact
+GR: NOVA SPORTS PREMIER LEAGUE ᴿᴬᵂ,novasportsprime.gr,gr1,Novasports.Premier.League..gr,exact
+GR: ERT SPORTS 1 ᴿᴬᵂ,,greektv,ertsports,manual
+GR: ERT SPORTS 2 ᴿᴬᵂ,,greektv,ertsports2,fuzzy
+GR: NOVA SPORTS 1 ᴿᴬᵂ,novasports1.gr,greektv,novasports1,exact
+GR: NOVA SPORTS 2 ᴿᴬᵂ,novasports2.gr,greektv,novasports2,exact
+GR: NOVA SPORTS 3 ᴿᴬᵂ,novasports3.gr,greektv,novasports3,exact
+GR: NOVA SPORTS 4 ᴿᴬᵂ,novasports4.gr,greektv,novasports4,exact
+GR: NOVA SPORTS 5 ᴿᴬᵂ,novasports5.gr,greektv,novasports5,exact
+GR: NOVA SPORTS 6 ᴿᴬᵂ,novasports6.gr,greektv,novasports6,exact
+GR: NOVA SPORTS PRIME ᴿᴬᵂ,novasportsprime.gr,gr1,Novasports.Prime.gr,exact
+GR: NOVA SPORTS START ᴿᴬᵂ,,gr1,Novasports.Start.gr,exact
+GR: NOVA SPORTS 24 ᴿᴬᵂ,naftemporiki.gr,,,NO GUIDE FOUND
+GR: NOVA EXTRA SPORTS 1 ᴿᴬᵂ,novasportsextra.gr,greektv,novasportsextra1,exact
+GR: NOVA EXTRA SPORTS 2 ᴿᴬᵂ,novasportsextra2.gr,greektv,novasportsextra2,exact
+GR: NOVA EXTRA SPORTS 3 ᴿᴬᵂ,novasportsextra3.gr,greektv,novasportsextra3,exact
+GR: NOVA EXTRA SPORTS 4 ᴿᴬᵂ,novasportsextra4.gr,,,NO GUIDE FOUND
+GR: COSMOTE SPORTS HIGHLIGHT ᴿᴬᵂ,cosmotesporthighlight.gr,greektv,magenta_sport_highlights,exact
+GR: COSMOTE SPORTS 1 ᴿᴬᵂ,cosmotesport1.gr,greektv,magenta_sport_1,exact
+GR: COSMOTE SPORTS 2 ᴿᴬᵂ,cosmotesport2.gr,greektv,magenta_sport_2,exact
+GR: COSMOTE SPORTS 3 ᴿᴬᵂ,cosmotesport3.gr,greektv,magenta_sport_3,exact
+GR: COSMOTE SPORTS 4 ᴿᴬᵂ,cosmotesport4.gr,greektv,magenta_sport_4,exact
+GR: COSMOTE SPORTS 5 ᴿᴬᵂ,cosmotesport5.gr,greektv,magenta_sport_5,exact
+GR: COSMOTE SPORTS 6 ᴿᴬᵂ,cosmotesport6.gr,greektv,magenta_sport_6,exact
+GR: COSMOTE SPORTS 7 ᴿᴬᵂ,cosmotesport7.gr,greektv,magenta_sport_7,exact
+GR: COSMOTE SPORTS 8 ᴿᴬᵂ,cosmotesport8.gr,greektv,magenta_sport_8,exact
+GR: COSMOTE SPORTS 9 ᴿᴬᵂ,cosmotesport9hd.gr,greektv,magenta_sport_9,exact
+GR: GINX TV SPORT ᴿᴬᵂ,,greektv,GINX eSports,fuzzy
+GR: EUROSPORT 1 ᴿᴬᵂ,eurosport1.gr,greektv,Eurosport1,exact
+GR: EUROSPORT 2 ᴿᴬᵂ,eurosport2.gr,greektv,Eurosport2,exact
+GR: ERT 1 ◉,TS,greektv,ert1,exact
+GR: ERT 2 ◉,TS,greektv,ert2,exact
+GR: ERT 3 ◉,TS,greektv,ert3,exact
+GR: MEGA ◉,Mega.gr,greektv,mega,exact
+GR: ANT1 ◉,ANT1.gr,greektv,ant1,exact
+GR: ANT1 ᵁᴴᴰ (ᴮᴷ),,greektv,ant1,exact
+GR: SKAI ◉,TS,greektv,skai,exact
+GR: ALPHA ◉,Alpha.gr,greektv,alpha,exact
+GR: OPEN ◉,OpenTV.gr,greektv,open,exact
+GR: MAKEDONIA TV ◉,01TV.fr,gr1,Μακεδονία.TV.HD.gr,exact
+GR: STAR ◉,Star.gr,greektv,star,exact
+GR: MAD GREEKZ,MADGreekz.gr,greektv,MAD GreekZ,exact
+GR: SMILE,SmileTV.gr,greektv,smile,exact
+GR: ALERT,,greektv,alert,exact
+GR: BLUE SKY,BlueSky.gr,gr1,Blue.Sky.gr,exact
+GR: HIGH TV,,gr1,HIGH.TV.gr,exact
+GR: RISE TV,,gr1,RISE.TV.gr,exact
+GR: EGNATIA TV,,,,NO GUIDE FOUND
+GR: PELLA TV,,,,NO GUIDE FOUND
+GR: EPIRUS TV 1,,greektv,epirustv1,exact
+GR: ART TV,,greektv,art,exact
+GR: BHMA TV,,greektv,vimatv,manual
+GR: IOANNINA TV,,,,NO GUIDE FOUND
+GR: START TV,StartTV.gr,gr1,START.gr,exact
+GR: CORFU TV,CorfuTV.gr,gr1,CORFU.TV.gr,exact
+GR: AXELWOS,,greektv,axelwostv,exact
+GR: VERGINA TV,,greektv,berginatv,exact
+GR: EUROPE1,,gr1,EUROPE.1.gr,exact
+GR: DION TV,,greektv,diontv,exact
+GR: EURO TV,,gr1,EURO.TV.gr,exact
+GR: GNOMI TV,,gr1,GNOMI.TV.gr,exact
+GR: TV100 SKG,,greektv,tv100,manual
+GR: AE CHANNEL THESSALONIKI,,gr1,AE.CHANNEL.Thessaloniki.gr,exact
+GR: 4E,,greektv,4e,exact
+GR: ART ᴴᴰ,,greektv,art,exact
+GR: ACTION 24 ᴴᴰ,,greektv,action24,exact
+GR: STAR KENTRIKIS ELLADOS ᴴᴰ,,gr1,Star.Kentrikis.Ellados.gr,exact
+GR: VILLAGE ᴴᴰ,,greektv,Village Cinema,manual
+GR: MAD VIRAL ᴴᴰ,,greektv,MAD Viral HD,exact
+GR: DA VINCI ᴴᴰ,,gr1,Da.Vinci.HD.gr,exact
+GR: MY ZEN TV ᴴᴰ,,greektv,MyZen TV,exact
+GR: MAD ᴴᴰ,,gr1,MAD.TV.gr,exact
+GR: KONTRA ᴴᴰ,,greektv,kontra,exact
+GR: ATTICA ᴴᴰ,,gr1,ATTICA.TV.gr,exact
+GR: ONE CHANNEL ᴴᴰ,ONEChannel.gr,gr1,One.Channel.HD.gr,exact
+GR: ERT 1 ᵁᴴᴰ,,greektv,ert1,exact
+GR: ERT 2 ᵁᴴᴰ,,greektv,ert2,exact
+GR: ERT 3 ᵁᴴᴰ,,greektv,ert3,exact
+GR: ERT NEWS ᵁᴴᴰ,,gr1,ΕΡΤ.NEWS.HD.gr,exact
+GR: MEGA ᵁᴴᴰ,Mega.gr,greektv,mega,exact
+GR: STAR ᵁᴴᴰ,Star.gr,greektv,star,exact
+GR: ANT1 ᵁᴴᴰ,ANT1.gr,greektv,ant1,exact
+GR: SKAI ᵁᴴᴰ,,greektv,skai,exact
+GR: ALPHA ᵁᴴᴰ,Alpha.gr,greektv,alpha,exact
+GR: OPEN ᵁᴴᴰ,OpenTV.gr,greektv,open,exact
+GR: MAKEDONIA TV ᵁᴴᴰ,,gr1,Μακεδονία.TV.HD.gr,exact
+GR: ERT WORLD ᵁᴴᴰ,ERTWorld.gr,gr1,ERT.WORLD.gr,exact
+GR: NAFTEMPORIKI TV,,gr1,Naftemporiki.TV.gr,exact
+GR: VILLAGE ᵁᴴᴰ,,greektv,Village Cinema,manual
+GR: NAUTICAL ᵁᴴᴰ,NauticalChannel.gr,greektv,Nautical Channel HD,exact
+GR: FOOD NETWORK ᵁᴴᴰ,,gr1,Food.Network.HD..gr,exact
+GR: INPLUS ᵁᴴᴰ,,greektv,INPlus,exact
+GR: MAGENTA CINEMA 1 ᴴᴰ ◉,CosmoteCinema1.gr,greektv,magenta_cinema_1,exact
+GR: MAGENTA CINEMA 2 ᴴᴰ ◉,CosmoteCinema2.gr,greektv,magenta_cinema_2,exact
+GR: MAGENTA CINEMA 3 ᴴᴰ ◉,CosmoteCinema3.gr,greektv,magenta_cinema_3,exact
+GR: MAGENTA SERIES ᴴᴰ ◉,CosmoteSeries.gr,gr1,Magenta.Series.HD.gr,exact
+GR: NOVA CINEMA 1 ᴴᴰ ◉,NovaCinema1.gr,greektv,novacinema1,exact
+GR: NOVA CINEMA 2 ᴴᴰ ◉,NovaCinema2.gr,greektv,novacinema2,exact
+GR: NOVA CINEMA 3 ᴴᴰ ◉,NovaCinema3.gr,greektv,novacinema3,exact
+GR: NOVA CINEMA 4 ᴴᴰ ◉,NovaCinema4.gr,greektv,novacinema4,exact
+GR: ANT1+ COMBAT ᴴᴰ ◉,Ant1.gr,,,NO GUIDE FOUND
+GR: ANT1 COMMEDY ᴴᴰ ◉,TS,greektv,Ant1 Comedy,fuzzy
+GR: ANT1 DRAMA ᴴᴰ ◉,TS,greektv,Ant1 Drama,exact
+GR: MAGENTA CINEMA 1 ᵁᴴᴰ ◉,CosmoteCinema1.gr,greektv,magenta_cinema_1,exact
+GR: MAGENTA CINEMA 2 ᵁᴴᴰ ◉,CosmoteCinema2.gr,greektv,magenta_cinema_2,exact
+GR: MAGENTA SERIES MARATHON ᵁᴴᴰ ◉,TS,gr1,Magenta.Series.Marathon.gr,exact
+GR: MAGENTA SERIES ᵁᴴᴰ ◉,CosmoteSeries.gr,gr1,Magenta.Series.HD.gr,exact
+GR: NOVA CINEMA 1 ᵁᴴᴰ ◉,NovaCinema1.gr,greektv,novacinema1,exact
+GR: NOVA CINEMA 2 ᵁᴴᴰ ◉,NovaCinema2.gr,greektv,novacinema2,exact
+GR: NOVA CINEMA 3 ᵁᴴᴰ ◉,NovaCinema3.gr,greektv,novacinema3,exact
+GR: NOVA CINEMA 4 ᵁᴴᴰ ◉,NovaCinema4.gr,greektv,novacinema4,exact
+GR: NOVA LIFE ᵁᴴᴰ ◉,TS,greektv,novalife,exact
+GR: FX LIFE ᵁᴴᴰ ◉,TS,greektv,fx Life,exact
+GR: FX ᵁᴴᴰ ◉,TS,greektv,fx,exact
+GR: EPIC DRAMA ᵁᴴᴰ ◉,TS,greektv,Epic Drama,exact
+GR: TCM ᵁᴴᴰ ◉,TCM.gr,greektv,tcm,exact
+GR: MAGENTA CINEMA 1 4K ◉,CosmoteCinema1.gr,greektv,magenta_cinema_1,exact
+GR: MAGENTA CINEMA 2  4K ◉,CosmoteCinema2.gr,greektv,magenta_cinema_2,exact
+GR: MAGENTA SERIES 4K ◉,CosmoteSeries.gr,gr1,Magenta.Series.HD.gr,exact
+GR: MAGENTA CINEMA KIDS 4K ◉,TS,,,NO GUIDE FOUND
+GR: NOVA CINEMA 1 4K ◉,NovaCinema1.gr,greektv,novacinema1,exact
+GR: NOVA CINEMA 2 4K ◉,NovaCinema2.gr,greektv,novacinema2,exact
+GR: NOVA CINEMA 3 4K ◉,NovaCinema3.gr,greektv,novacinema3,exact
+GR: NOVA CINEMA 4 4K ◉,NovaCinema4.gr,greektv,novacinema4,exact
+GR: NOVA LIFE 4K ◉,TS,greektv,novalife,exact
+GR: DISNEY,DisneyChannel.gr,greektv,Disney Channel,exact
+GR: DISNEY JUNIOR,DisneyJunior.gr,greektv,Disney Junior,exact
+GR: NICKELODEON,Nickelodeon.gr,greektv,nickelodeon,exact
+GR: NICKELODEON+,,greektv,nickelodeon,exact
+GR: IDJ KIDS ᴴᴰ,,greektv,IDJKids,exact
+GR: ERTFLIX KIDS ᵁᴴᴰ,,,,NO GUIDE FOUND
+GR: BABY TV,,gr1,Baby.TV.gr,exact
+GR: DUCK TV ᴴᴰ,,gr1,duck.TV.gr,exact
+GR: BOOMERANG ᵁᴴᴰ,Boomerang.gr,cy1,Boomerang.HD.cy,exact
+GR: COSMOTE FILM 1 4K,,,,NO GUIDE FOUND
+GR: COSMOTE ACTION 1 4K,,,,NO GUIDE FOUND
+GR: COSMOTE HORROR 1 4K,,,,NO GUIDE FOUND
+GR: COSMOTE SCI-FI 1 4K,,,,NO GUIDE FOUND
+GR: COSMOTE NETFLIX 1 4K,,,,NO GUIDE FOUND
+GR: COSMOTE NETFLIX 2 4K,,,,NO GUIDE FOUND
+GR: COSMOTE COMEDY 1 4K,,,,NO GUIDE FOUND
+GR: COSMOTE KIDS 1 4K,,,,NO GUIDE FOUND
+GR: COSMOTE DOCUMENTARY 1 4K,,,,NO GUIDE FOUND
+GR: COSMOTE DOCUMENTARY 2 4K,,,,NO GUIDE FOUND
+GR: ANT1+ SPORTS 1 ᴿᴬᵂ ◉,TS,,,NO GUIDE FOUND
+GR: ANT1+ SPORTS 2 ᴿᴬᵂ ◉,TS,,,NO GUIDE FOUND
+GR: ANT1+ SPORTS 3 ᴿᴬᵂ ◉,TS,,,NO GUIDE FOUND
+GR: SPORT FM TV 1 ᴿᴬᵂ ◉,TS,gr1,SPORT.FM.TV.1.gr,exact
+GR: SPORT FM TV 2 ᴿᴬᵂ ◉,TS,gr1,SPORT.FM.TV.2.gr,exact
+GR: SPORT FM TV 3 ᴿᴬᵂ ◉,TS,greektv,sportfmtv3,exact
+GR: SPORT FM TV 4 ᴿᴬᵂ ◉,TS,greektv,sportfmtv4,exact
+GR: SPORT FM TV 5 ᴿᴬᵂ ◉,TS,greektv,sportfmtv5,exact
+GR: EUROSPORT ⁴ᴷ ³⁸⁴⁰ᴾ ᴾᴾⱽ ◉,euronews.gr,,,NO GUIDE FOUND
+GR: ERT SPORTS 1 ᴿᴬᵂ ◉,TS,greektv,ertsports,manual
+GR: ERT SPORTS 2 ᴿᴬᵂ ◉,TS,greektv,ertsports2,fuzzy
+GR: ERT SPORTS 3 ᴿᴬᵂ ◉,TS,greektv,ertsports3,fuzzy
+GR: LIVESPORTS CHANNEL ᴿᴬᵂ ◉,TS,,,NO GUIDE FOUND
+GR: RACING CHANNEL ᴿᴬᵂ ◉,TS,,,NO GUIDE FOUND
+GR: SPORT PLUS ᴿᴬᵂ ◉,TS,,,NO GUIDE FOUND
+GR: VIRTUAL GAMES 1 ᴿᴬᵂ ◉,TS,,,NO GUIDE FOUND
+GR: VIRTUAL GAMES 2 ᴿᴬᵂ ◉,TS,,,NO GUIDE FOUND
+GR: VIRTUAL GAMES 3 ᴿᴬᵂ ◉,TS,,,NO GUIDE FOUND
+GR: ERT SPORTS 4 ᴿᴬᵂ ᴾᴾⱽ ◉,TS,greektv,ertsports4,fuzzy
+GR: EUROSPORT 1 ᴿᴬᵂ ◉,eurosport1.gr,greektv,Eurosport1,exact
+GR: EUROSPORT 2 ᴿᴬᵂ ◉,eurosport2.gr,greektv,Eurosport2,exact
+GR: EUROSPORT 3 ᴿᴬᵂ ◉,TS,,,NO GUIDE FOUND
+GR: EUROSPORT 4 ᴿᴬᵂ ◉,TS,,,NO GUIDE FOUND
+GR: EUROSPORT 5 ᴿᴬᵂ ◉,TS,,,NO GUIDE FOUND
+GR: EUROSPORT 6 ᴿᴬᵂ ◉,TS,,,NO GUIDE FOUND
+GR: EUROSPORT 7 ᴿᴬᵂ ◉,TS,,,NO GUIDE FOUND
+GR: EUROSPORT 8 ᴿᴬᵂ ◉,TS,,,NO GUIDE FOUND
+GR: EUROSPORT 9 ᴿᴬᵂ ◉,TS,,,NO GUIDE FOUND
+GR: NOVA SPORTS PREMIER LEAGUE ᴴᴰ ◉,novasportsprime.gr,gr1,Novasports.Premier.League..gr,exact
+GR: NOVA SPORTS PRIME ᴴᴰ ◉,novasportsprime.gr,gr1,Novasports.Prime.gr,exact
+GR: NOVA SPORTS START ᴴᴰ ◉,TS,gr1,Novasports.Start.gr,exact
+GR: NOVA SPORTS 1 ᴴᴰ ◉,novasports1.gr,greektv,novasports1,exact
+GR: NOVA SPORTS 2 ᴴᴰ ◉,novasports2.gr,greektv,novasports2,exact
+GR: NOVA SPORTS 3 ᴴᴰ ◉,novasports3.gr,greektv,novasports3,exact
+GR: NOVA SPORTS 4 ᴴᴰ ◉,novasports4.gr,greektv,novasports4,exact
+GR: NOVA SPORTS 5 ᴴᴰ ◉,novasports5.gr,greektv,novasports5,exact
+GR: NOVA SPORTS 6 ᴴᴰ ◉,novasports6.gr,greektv,novasports6,exact
+GR: NOVA SPORTS PRIME SD,novasportsprime.gr,gr1,Novasports.Prime.gr,exact
+GR: NOVA SPORTS PREMIER LEAGUE SD,novasportsprime.gr,gr1,Novasports.Premier.League..gr,exact
+GR: NOVA SPORTS START SD,,gr1,Novasports.Start.gr,exact
+GR: NOVA SPORTS 1 SD,novasports1.gr,greektv,novasports1,exact
+GR: NOVA SPORTS 2 SD,novasports2.gr,greektv,novasports2,exact
+GR: NOVA SPORTS 3 SD,novacinema3.gr,greektv,novasports3,exact
+GR: NOVA SPORTS 4 SD,novasports4.gr,greektv,novasports4,exact
+GR: NOVA SPORTS 5 SD,novasports5.gr,greektv,novasports5,exact
+GR: NOVA SPORTS 6 SD,novasports6.gr,greektv,novasports6,exact
+GR: NOVA SPORTS NEWS ᴿᴬᵂ ᴱᴼᴺ,,gr1,Novasports.News.gr,exact
+GR: NOVA SPORTS PREMIERE LEAGUE ᴿᴬᵂ ᴱᴼᴺ,novasportsprime.gr,gr1,Novasports.Premier.League..gr,fuzzy
+GR: NOVA SPORTS PRIME ᴿᴬᵂ ᴱᴼᴺ,novasportsprime.gr,gr1,Novasports.Prime.gr,exact
+GR: NOVA SPORTS START ᴿᴬᵂ ᴱᴼᴺ,,gr1,Novasports.Start.gr,exact
+GR: NOVA SPORTS 1 LEAGUE ᴿᴬᵂ ᴱᴼᴺ,,gr1,Novasports1.League.HD.gr,exact
+GR: NOVA SPORTS 2 LEAGUE ᴿᴬᵂ ᴱᴼᴺ,,gr1,Novasports2.League.HD.gr,exact
+GR: NOVA SPORTS 1 ᴿᴬᵂ ᴱᴼᴺ,novasports1.gr,greektv,novasports1,exact
+GR: NOVA SPORTS 2 ᴿᴬᵂ ᴱᴼᴺ,novasports2.gr,greektv,novasports2,exact
+GR: NOVA SPORTS 3 ᴿᴬᵂ ᴱᴼᴺ,novasports3.gr,greektv,novasports3,exact
+GR: NOVA SPORTS 4 ᴿᴬᵂ ᴱᴼᴺ,novasports4.gr,greektv,novasports4,exact
+GR: NOVA SPORTS 5 ᴿᴬᵂ ᴱᴼᴺ,novasports5.gr,greektv,novasports5,exact
+GR: NOVA SPORTS 6 ᴿᴬᵂ ᴱᴼᴺ,novasports6.gr,greektv,novasports6,exact
+GR: NOVA SPORTS EXTRA 1 ᴿᴬᵂ ᴱᴼᴺ,novasportsextra.gr,greektv,novasportsextra1,exact
+GR: NOVA SPORTS EXTRA 2 ᴿᴬᵂ ᴱᴼᴺ,novasportsextra2.gr,greektv,novasportsextra2,exact
+GR: NOVA SPORTS EXTRA 3 ᴿᴬᵂ ᴱᴼᴺ,novasportsextra3.gr,greektv,novasportsextra3,exact
+GR: NOVA SPORTS EXTRA 4 ᴿᴬᵂ ᴱᴼᴺ,novasportsextra4.gr,,,NO GUIDE FOUND
+GR: NOVA SPORTS PREMIER LEAGUE ᴿᴬᵂ ˢᵃᵗ,novasportsprime.gr,gr1,Novasports.Premier.League..gr,exact
+GR: NOVA SPORTS 1 ᴿᴬᵂ ˢᵃᵗ,novasports1.gr,greektv,novasports1,exact
+GR: NOVA SPORTS 2 ᴿᴬᵂ ˢᵃᵗ,novasports2.gr,greektv,novasports2,exact
+GR: NOVA SPORTS 3 ᴿᴬᵂ ˢᵃᵗ,novasports3.gr,greektv,novasports3,exact
+GR: NOVA SPORTS 4 ᴿᴬᵂ ˢᵃᵗ,novasports4.gr,greektv,novasports4,exact
+GR: NOVA SPORTS 5 ᴿᴬᵂ ˢᵃᵗ,novasports5.gr,greektv,novasports5,exact
+GR: NOVA SPORTS 6 ᴿᴬᵂ ˢᵃᵗ,novasports6.gr,greektv,novasports6,exact
+GR: NOVA SPORTS PRIME ᴿᴬᵂ ˢᵃᵗ,novasportsprime.gr,gr1,Novasports.Prime.gr,exact
+GR: NOVA SPORTS START ᴿᴬᵂ ˢᵃᵗ,,gr1,Novasports.Start.gr,exact
+GR: NOVA SPORTS EXTRA 1 ᴿᴬᵂ ˢᵃᵗ,novasportsextra.gr,greektv,novasportsextra1,exact
+GR: NOVA SPORTS EXTRA 2 ᴿᴬᵂ ˢᵃᵗ,novasportsextra2.gr,greektv,novasportsextra2,exact
+GR: NOVA SPORTS EXTRA 3 ᴿᴬᵂ ˢᵃᵗ,novasportsextra3.gr,greektv,novasportsextra3,exact
+GR: NOVA SPORTS EXTRA 4 ᴿᴬᵂ ˢᵃᵗ,novasportsextra4.gr,,,NO GUIDE FOUND
+GR: MAGENTA SPORT HIGHLIGHTS ᴿᴬᵂ,,greektv,magenta_sport_highlights,exact
+GR: MAGENTA SPORT LEAGUE 1 ᴴᴰ,,greektv,magenta_sport_1_league,exact
+GR: MAGENTA SPORT LEAGUE 2 ᴴᴰ,,greektv,magenta_sport_2_league,exact
+GR: MAGENTA SPORT LEAGUE 3 ᴴᴰ,,greektv,magenta_sport_3_league,exact
+GR: MAGENTA SPORT LEAGUE 4 ᴴᴰ,,greektv,magenta_sport_4_league,exact
+GR: MAGENTA SPORT 1 ᴴᴰ,,greektv,magenta_sport_1,exact
+GR: MAGENTA SPORT 2 ᴴᴰ,,greektv,magenta_sport_2,exact
+GR: MAGENTA SPORT 3 ᴴᴰ,,greektv,magenta_sport_3,exact
+GR: MAGENTA SPORT 4 ᴴᴰ,,greektv,magenta_sport_4,exact
+GR: MAGENTA SPORT 5 ᴴᴰ,,greektv,magenta_sport_5,exact
+GR: MAGENTA SPORT 6 ᴴᴰ,,greektv,magenta_sport_6,exact
+GR: MAGENTA SPORT LEAGUE 1 SD,,greektv,magenta_sport_1_league,exact
+GR: MAGENTA SPORT LEAGUE 2 SD,,greektv,magenta_sport_2_league,exact
+GR: MAGENTA SPORT LEAGUE 3 SD,,greektv,magenta_sport_3_league,exact
+GR: MAGENTA SPORT LEAGUE 4 SD,,greektv,magenta_sport_4_league,exact
+GR: MAGENTA SPORT 1 SD,,greektv,magenta_sport_1,exact
+GR: MAGENTA SPORT 2 SD,,greektv,magenta_sport_2,exact
+GR: MAGENTA SPORT 3 SD,,greektv,magenta_sport_3,exact
+GR: MAGENTA SPORT 4 SD,,greektv,magenta_sport_4,exact
+GR: MAGENTA SPORT 5 SD,,greektv,magenta_sport_5,exact
+GR: MAGENTA SPORT 6 SD,,greektv,magenta_sport_6,exact
+GR: MAGENTA SPORT ⁴ᴷ ³⁸⁴⁰ᴾ,,greektv,magenta_sport_4k,exact
+GR: MAGENTA SPORT LEAGUE 1 ᴿᴬᵂ,,greektv,magenta_sport_1_league,exact
+GR: MAGENTA SPORT LEAGUE 2 ᴿᴬᵂ,,greektv,magenta_sport_2_league,exact
+GR: MAGENTA SPORT LEAGUE 3 ᴿᴬᵂ,,greektv,magenta_sport_3_league,exact
+GR: MAGENTA SPORT LEAGUE 4 ᴿᴬᵂ,,greektv,magenta_sport_4_league,exact
+GR: MAGENTA SPORT 1 ᴿᴬᵂ,,greektv,magenta_sport_1,exact
+GR: MAGENTA SPORT 2 ᴿᴬᵂ,,greektv,magenta_sport_2,exact
+GR: MAGENTA SPORT 3 ᴿᴬᵂ,,greektv,magenta_sport_3,exact
+GR: MAGENTA SPORT 4 ᴿᴬᵂ,,greektv,magenta_sport_4,exact
+GR: MAGENTA SPORT 5 ᴿᴬᵂ,,greektv,magenta_sport_5,exact
+GR: MAGENTA SPORT 6 ᴿᴬᵂ,,greektv,magenta_sport_6,exact
+GR: MAGENTA SPORT 7 ᴿᴬᵂ,,greektv,magenta_sport_7,exact
+GR: MAGENTA SPORT 8 ᴿᴬᵂ,,greektv,magenta_sport_8,exact
+GR: MAGENTA SPORT 9 ᴿᴬᵂ,,greektv,magenta_sport_9,exact
+GR: NR1 ᴴᴰ,,greektv,NR1,exact
+GR: ERTFLIX MUSIC ᵁᴴᴰ,,,,NO GUIDE FOUND
+GR: JUST MUSIC ᵁᴴᴰ,,,,NO GUIDE FOUND
+GR: PANIK TV ᵁᴴᴰ,,gr1,Panik.TV.gr,exact
+GR: MTV HITS ᵁᴴᴰ,,,,NO GUIDE FOUND
+GR: MTV 00S,,,,NO GUIDE FOUND
+GR: MTV,,greektv,mtv,exact
+GR: MAGENTA HISTORY ᵁᴴᴰ ◉,CosmoteHistory.gr,greektv,Magenta History,exact
+GR: DISCOVERY ᵁᴴᴰ ◉,TS,gr1,Discovery.gr,exact
+GR: DISCOVERY ID ᵁᴴᴰ ◉,TS,greektv,InvestigationDiscovery,manual
+GR: CRIME INVESTIGATION ◉,TS,gr1,Crime.+.Investigation.gr,exact
+GR: NATIONAL GEOGRAPHIC ᵁᴴᴰ ◉,NatGeo.gr,gr1,National.Geographic.gr,exact
+GR: NATIONAL GEOGRAPHIC WILD ᵁᴴᴰ ◉,NatGeoWild.gr,gr1,National.Geographic.gr,fuzzy
+GR: ANIMAL PLANET ᵁᴴᴰ ◉,AnimalPlanet.gr,gr1,Animal.Planet.gr,exact
+GR: HISTORY ᵁᴴᴰ ◉,TS,gr1,The.HISTORY.Channel.HD.gr,exact
+GR: HISTORY 2 ᵁᴴᴰ ◉,TS,,,NO GUIDE FOUND
+GR: BBC EARTH ᵁᴴᴰ ◉,BBCEarth.gr,gr1,BBC.Earth.HD.gr,exact
+GR: VIASAT HISTORY ᵁᴴᴰ ◉,ViasatHistory.gr,gr1,Viasat.History.gr,exact
+GR: VIASAT NATURE ᵁᴴᴰ ◉,ViasatNature.gr,gr1,Viasat.Nature.gr,exact
+GR: VIASAT EXPLORE ᵁᴴᴰ ◉,ViasatExplore.gr,gr1,Viasat.Explore.gr,exact
+GR: TLC ᵁᴴᴰ ◉,TS,greektv,TLC,exact
+GR: ENTERTAIMENT ᵁᴴᴰ ◉,TS,gr1,E!.Entertainment.HD.gr,fuzzy
+GR: TRAVEL ᵁᴴᴰ ◉,TS,greektv,Travel Channel,exact
+GR: ERT ᴴᴰ,,,,NO GUIDE FOUND
+GR: ERT 1 ᴴᴰ,,greektv,ert1,exact
+GR: ERT 1 ⁽ᴮᴷ⁾ ᴴᴰ,,greektv,ert1,exact
+GR: ERT 2 ᴴᴰ,,greektv,ert2,exact
+GR: ERT 2 ⁽ᴮᴷ⁾ ᴴᴰ,,greektv,ert2,exact
+GR: ERT 3 ᴴᴰ,,greektv,ert3,exact
+GR: ERT 3 ⁽ᴮᴷ⁾ ᴴᴰ,,greektv,ert3,exact
+GR: ERT 3 ⁽ᴮᴷ⁾ ᴴᴰ,,greektv,ert3,exact
+GR: ERT WORLD ᴴᴰ,ERTWorld.gr,gr1,ERT.WORLD.gr,exact
+GR: ERT WORLD ⁽ᴮᴷ⁾ ᴴᴰ,ERTWorld.gr,gr1,ERT.WORLD.gr,exact
+GR: ALPHA TV ᴴᴰ,Alpha.gr,greektv,alpha,exact
+GR: ALPHA SAT ᴴᴰ,,greektv,alpha,exact
+GR: ALPHA SAT ⁽ᴮᴷ⁾ ᴴᴰ,,greektv,alpha,exact
+GR: MEGA COSMOS ᴴᴰ,,gr1,Mega.Cosmos.gr,exact
+GR: SKAI ᴴᴰ,,greektv,skai,exact
+GR: SKAI ⁽ᴮᴷ⁾ ᴴᴰ,,greektv,skai,exact
+GR: SKAI ⁽ᴮᴷ⁾ ᴴᴰ,,greektv,skai,exact
+GR: STAR CHANNEL ᴴᴰ,,greektv,star,exact
+GR: STAR ⁽ᴮᴷ⁾ ᴴᴰ,Star.gr,greektv,star,exact
+GR: GMC ᴴᴰ,,,,NO GUIDE FOUND
+GR: GREEK SPORTS CHANNEL ᴴᴰ,,,,NO GUIDE FOUND
+GR: NGTV ᴴᴰ,,,,NO GUIDE FOUND
+GR: 4E ᴴᴰ,,greektv,4e,exact
+GR: ACTION 24 ᴴᴰ,,greektv,action24,exact
+GR: ALPH ᴴᴰ,Alpha.gr,greektv,alpha,fuzzy
+GR: ANT 1 ᴴᴰ,ant1.gr,greektv,ant1,exact
+GR: BARAZA TV DEEP HOUSE ᴴᴰ,,,,NO GUIDE FOUND
+GR: BARAZA TV RELAXING ᴴᴰ,,,,NO GUIDE FOUND
+GR: CRETA ᴴᴰ,,greektv,creta,exact
+GR: DELTA TV ᴴᴰ,,greektv,deltatv,exact
+GR: EPSILON TV ᴴᴰ,Epsilon.gr,greektv,epsilon,exact
+GR: HELLENIC ᴴᴰ,,,,NO GUIDE FOUND
+GR: KONTRA CHANNEL ᴴᴰ,,greektv,kontra,exact
+GR: LYCHNOS TV ᴴᴰ,,greektv,lychnos,exact
+GR: MAKEDONIA ᴴᴰ,,gr1,Μακεδονία.TV.HD.gr,exact
+GR: NOTIOI TV ᴴᴰ,,,,NO GUIDE FOUND
+GR: PANIK TV ᴴᴰ,,gr1,Panik.TV.gr,exact
+GR: SKAI TV ᴴᴰ,,greektv,skai,exact
+GR: SYROS TV1 ᴴᴰ,,gr1,SYROS.TV1.gr,exact
+GR: VOULI ᴴᴰ,,greektv,vouli,exact
+GR: XPLORE ᴴᴰ,ViasatExplore.gr,,,NO GUIDE FOUND
+GR: ΒΟΥΛΉ ΤΗΛΕΌΡΑΣΗ 2 ᴴᴰ,Parliament.gr,,,NO GUIDE FOUND
+GR: MONTREAL GREEK TV ᴴᴰ,,,,NO GUIDE FOUND
+GR: 4E ᴴᴰ,,greektv,4e,exact
+GR: ANT 1 ᴴᴰ,ant1.gr,greektv,ant1,exact
+GR: ANT1 ᴴᴰ,,greektv,ant1,exact
+GR: BOYHAH TV 1 ᴴᴰ,,,,NO GUIDE FOUND
+GR: EGNATIA TV ᴴᴰ,,,,NO GUIDE FOUND
+GR: GRROVY ᴴᴰ,,,,NO GUIDE FOUND
+GR: MAKEDONIA TV ᴴᴰ,,gr1,Μακεδονία.TV.HD.gr,exact
+GR: MEGA ᴴᴰ,Mega.gr,greektv,mega,exact
+GR: MEGA TV ᴴᴰ,Mega.gr,greektv,mega,exact
+GR: OPEN BEYOND ᴴᴰ,,gr1,OPEN.BEYOND.HD.gr,exact
+GR: OPEN BEYOND TV ᴴᴰ,,gr1,OPEN.BEYOND.HD.gr,exact
+GR: RIK SAT ᴴᴰ,,gr1,RIK.Sat.gr,exact
+GR: ALPHA ᴴᴰ,Alpha.gr,greektv,alpha,exact
+GR: ANTENNA ᴴᴰ,,,,NO GUIDE FOUND
+GR: GREEK CINEMA ᴴᴰ,,greektv,Greek Cinema,exact
+GR: SPORT PLUS ᴴᴰ,,,,NO GUIDE FOUND
+GR: EPT 1 4K,,greektv,ert1,exact
+GR: EPT 1 HD,,greektv,ert1,exact
+GR: EPT 2 HD,,greektv,ert2,exact
+GR: EPT 3 4K,,greektv,ert3,exact
+GR: EPT 3 HD,,greektv,ert3,exact
+GR: ERT NEWS,,gr1,ΕΡΤ.NEWS.HD.gr,exact
+GR: ANT 1,,greektv,ant1,exact
+GR: ALPHA 4K,,greektv,alpha,exact
+GR: MEGA CHANNEL,,greektv,mega,exact
+GR: MEGA CHANNEL 4K,,greektv,mega,exact
+GR: MEGA CHANNEL HD,,greektv,mega,exact
+GR: SKAI,,greektv,skai,exact
+GR: SKAI 4K,,greektv,skai,exact
+GR: SKAI HD,,greektv,skai,exact
+GR: STAR,,greektv,star,exact
+GR: STAR 4K,,greektv,star,exact
+GR: STAR HD,,greektv,star,exact
+GR: EXTRA CHANNEL,,gr1,EXTRA.gr,exact
+GR: ACTION 24,,greektv,action24,exact
+GR: ALIBI 4K,,,,NO GUIDE FOUND
+GR: ALPHA SAT (NA),,greektv,alpha,exact
+GR: ANT1+ COMEDY,,greektv,Ant1 Comedy,exact
+GR: ANT1+ DRAMA,,greektv,Ant1 Drama,exact
+GR: ART,,greektv,art,exact
+GR: ART TV,,greektv,art,exact
+GR: ART TV,,greektv,art,exact
+GR: ATTICA TV,,gr1,ATTICA.TV.gr,exact
+GR: BEST TV,,gr1,BEST.gr,exact
+GR: BLUE SKY,,gr1,Blue.Sky.gr,exact
+GR: CRETA,,greektv,creta,exact
+GR: CRIME+ INVESTIGATION HD,,gr1,Crime.+.Investigation.gr,exact
+GR: DAVE 4K,,,,NO GUIDE FOUND
+GR: DELTA TV,,greektv,deltatv,exact
+GR: E4 4K,,,,NO GUIDE FOUND
+GR: EGNATIA TV,,,,NO GUIDE FOUND
+GR: FAROS TV CY,,,,NO GUIDE FOUND
+GR: GREEK TV LONDON,,,,NO GUIDE FOUND
+GR: GROOVY,,,,NO GUIDE FOUND
+GR: HELLENIC TV,,,,NO GUIDE FOUND
+GR: HIGH TV,,gr1,HIGH.TV.gr,exact
+GR: IONIAN CHANNEL,,greektv,ionian,exact
+GR: KONTRA TV 4K,,greektv,kontra,exact
+GR: LYCHNOS,,greektv,lychnos,exact
+GR: MEGA COSMOS HD,,gr1,Mega.Cosmos.gr,exact
+GR: MONTREAL GREEK TV,,,,NO GUIDE FOUND
+GR: NAUTICAL,,greektv,Nautical Channel HD,exact
+GR: NOTIOI TV,,,,NO GUIDE FOUND
+GR: ODYSSEY (NA),,,,NO GUIDE FOUND
+GR: ONE TV HD,,gr1,One.Channel.HD.gr,exact
+GR: PANIK TV,,gr1,Panik.TV.gr,exact
+GR: RISE,,gr1,RISE.TV.gr,exact
+GR: SAMIAKI TV,,greektv,samiakitv,exact
+GR: SAMIAKI TV,,greektv,samiakitv,exact
+GR: TV 100,,greektv,tv100,exact
+GR: TV CRETA,,greektv,creta,exact
+GR: TV GOLD,,,,NO GUIDE FOUND
+GR: MAGENTA CINEMA 1 HD,,greektv,magenta_cinema_1,exact
+GR: MAGENTA CINEMA 2 HD,,greektv,magenta_cinema_2,exact
+GR: MAGENTA CINEMA 3 HD,,greektv,magenta_cinema_3,exact
+GR: MAGENTA SERIES,,gr1,Magenta.Series.HD.gr,exact
+GR: MAGENTA SERIES HD,,gr1,Magenta.Series.HD.gr,exact
+GR: OTE SERIES UHD,,gr1,Magenta.Series.HD.gr,exact
+GR: OTECINEMA 1 UHD,,greektv,magenta_cinema_1,exact
+GR: OTECINEMA 2 UHD,,greektv,magenta_cinema_2,exact
+GR: OTECINEMA 3 UHD,,greektv,magenta_cinema_3,exact
+GR: NOVACINEMA 1 UHD,,greektv,novacinema1,exact
+GR: NOVACINEMA 2 UHD,,greektv,novacinema2,exact
+GR: NOVACINEMA 3 UHD,,greektv,novacinema3,exact
+GR: NOVACINEMA 4 UHD,,greektv,novacinema4,exact
+GR: NOVALIFE UHD,,greektv,novalife,exact
+GR: FOX CHANNEL HD,,cy1,FOX.HD.cy,exact
+GR: FOX LIFE HD,,cy1,FoxLife.HD.cy,exact
+GR: VILLAGE,,greektv,Village Cinema,manual
+GR: FILME 4 4K,,,,NO GUIDE FOUND
+GR: TCM HD,,greektv,tcm,exact
+GR: BOOMERANG,,cy1,Boomerang.HD.cy,exact
+GR: NICKELODEON,,greektv,nickelodeon,exact
+GR: KIDS 1,,,,NO GUIDE FOUND
+GR: KIDS 3,,,,NO GUIDE FOUND
+GR: KIDS 2,,,,NO GUIDE FOUND
+GR: KIDS 4,,,,NO GUIDE FOUND
+GR: KIDS 5,,,,NO GUIDE FOUND
+GR: KIDS 6,,,,NO GUIDE FOUND
+GR: KIDS 7,,,,NO GUIDE FOUND
+GR: KIDS 8,,,,NO GUIDE FOUND
+GR: KIDS 9,,,,NO GUIDE FOUND
+GR: KIDS 10,,,,NO GUIDE FOUND
+GR: ANT1+ JUST MUSIC,,,,NO GUIDE FOUND
+GR: BARAZA TV HD GREEK HITS,,,,NO GUIDE FOUND
+GR: BARAZA TV HD MUSIC DANCE HITS,,,,NO GUIDE FOUND
+GR: BARAZA TV MUSIC HITS 1,,,,NO GUIDE FOUND
+GR: MAD GREEKZ,,greektv,MAD GreekZ,exact
+GR: MAD HITS/VIRAAL HD,,,,NO GUIDE FOUND
+GR: ANIMAL PLANET 4K,,gr1,Animal.Planet.gr,exact
+GR: BBC EARTH HD,,gr1,BBC.Earth.HD.gr,exact
+GR: MAGENTA HISTORY HD,,greektv,Magenta History,exact
+GR: DISCOVERY CHANNEL HD,,gr1,Discovery.gr,exact
+GR: FOOD NETWORK HD,,gr1,Food.Network.HD..gr,exact
+GR: HISTORY,,gr1,The.HISTORY.Channel.HD.gr,exact
+GR: NATIONAL GEOGRAPHIC HD,,gr1,National.Geographic.gr,exact
+GR: NATIONAL GEOGRAPHIC WILD HD,,gr1,National.Geographic.gr,fuzzy
+GR: NRG TV,,,,NO GUIDE FOUND
+GR: OTE HISTORY,,greektv,Magenta History,exact
+GR: PLAY TV,,,,NO GUIDE FOUND
+GR: TLC,,greektv,TLC,exact
+GR: TRAVEL CHANNEL,,greektv,Travel Channel,exact
+GR: VIASAT EXPLORE,,gr1,Viasat.Explore.gr,exact
+GR: VIASAT HISTORY,,gr1,Viasat.History.gr,exact
+GR: VIASAT NATURE,,gr1,Viasat.Nature.gr,exact
+GR: XPLORE,,,,NO GUIDE FOUND
+CY: RIK 1 SD ◉,TS,cy1,RIK.1.cy,exact
+CY: RIK 2 SD ◉,TS,cy1,RIK.2.cy,exact
+CY: RIK SAT SD,,cy1,RIK.HD.cy,exact
+CY: RIK SAT,,cy1,RIK.HD.cy,exact
+CY: RIK SAT CY,,cy1,RIK.HD.cy,exact
+CY: ANT1 CY ᵁᴴᴰ ◉,TS,cy1,ANT1.cy,exact
+CY: ANT1 ᵁᴴᴰ (ᴮᴷ),,cy1,ANT1.cy,exact
+CY: ANT1,,cy1,ANT1.cy,exact
+CY: ANT1 CYPRUS,,cy1,ANT1.cy,exact
+CY: SIGMA SD ◉,Sigma.cy,cy1,Sigma.cy,exact
+CY: SIGMA ᴴᴰ (ᴮᴷ),,cy1,Sigma.cy,exact
+CY: SIGMA CY,,cy1,Sigma.cy,exact
+CY: OMEGA SD ◉,OmegaTV.cy,cy1,OMEGA.cy,exact
+CY: OMEGA ᴴᴰ (ᴮᴷ),,cy1,OMEGA.cy,exact
+CY: OMEGA CYPRUS,,cy1,OMEGA.cy,exact
+CY: ALPHA CY ᵁᴴᴰ ◉,Alpha.cy,cy1,ALPHA.cy,exact
+CY: ALPHA CYPRUS,,cy1,ALPHA.cy,exact
+CY: PLUS TV SD ◉,PlusTV.cy,cy1,Plus.cy,exact
+CY: CAPITAL SD,Capital.cy,cy1,Capital.cy,exact
+CY: CAPITAL,,cy1,Capital.cy,exact
+CY: ONE CHANNEL CY SD ◉,TS,cy1,ONE.CHANNEL.CY.cy,exact
+CY: VERGINA CY SD,,cy1,Vergina.TV.cy,exact
+CY: GREEK CINEMA SD,,greektv,Greek Cinema,exact
+CY: MOVIES BEST ᵁᴴᴰ,,cy1,Movies.Best.HD.cy,exact
+CY: CARTOON NETWORK ᴴᴰ,,cy1,Cartoon.Network.HD.cy,exact
+CY: BABY TV SD,,cy1,Baby.TV.cy,exact
+CY: BABY TV,,cy1,Baby.TV.cy,exact
+CY: RIK ᴴᴰ,,cy1,RIK.HD.cy,exact
+CY: CYTAVISION SPORT PREMIERE LEAGUE ᴴᴰ ◉,TS,cy1,Cytavision.Sports.Premier.League.cy,fuzzy
+CY: CABLENET SPORT 1 ᴴᴰ ◉,CablenetSports1.cy,cy1,Cablenet.Sports.1HD.cy,exact
+CY: CABLENET SPORT 2 ᴴᴰ ◉,CablenetSports2.cy,cy1,Cablenet.Sports.2HD.cy,exact
+CY: CABLENET SPORT 3 ᴴᴰ ◉,TS,cy1,CablenetSports.3HD.cy,exact
+CY: OMONOIA TV ᴴᴰ ◉,TS,cy1,OMONOIA.TV.cy,exact
+CY: CYTAVISION SPORT 1 ᴴᴰ,cytavisionsports1.cy,cy1,Cytavision.Sports.1HD.cy,exact
+CY: CYTAVISION SPORT 2 ᴴᴰ,cytavisionsports2.cy,cy1,Cytavision.Sports.2HD.cy,exact
+CY: CYTAVISION SPORT 3 ᴴᴰ,cytavisionsports3.cy,cy1,Cytavision.Sports.3HD.cy,exact
+CY: CYTAVISION SPORT 4 ᴴᴰ ◉,CytavisionSports4.cy,cy1,Cytavision.Sports.4HD.cy,exact
+CY: CYTAVISION SPORT 5 ᴴᴰ ◉,CytavisionSports5.cy,cy1,Cytavision.Sports.5HD.cy,exact
+CY: CYTAVISION SPORT 6 ᴴᴰ ◉,CytavisionSports6.cy,cy1,Cytavision.Sports.6HD.cy,exact
+CY: CYTAVISION SPORT 7 ᴴᴰ ◉,TS,cy1,Cytavision.Sports.7HD.cy,exact
+CY: CYTAVISION SPORT 8 ᴴᴰ ◉,TS,cy1,Cytavision.Sports.8HD.cy,exact
+CY: CYTAVISION SPORT 1 ᴿᴬᵂ ◉,CytavisionSports1.cy,cy1,Cytavision.Sports.1HD.cy,exact
+CY: CYTAVISION SPORT 2 ᴿᴬᵂ ◉,CytavisionSports2.cy,cy1,Cytavision.Sports.2HD.cy,exact
+CY: CYTAVISION SPORT 3 ᴿᴬᵂ ◉,CytavisionSports3.cy,cy1,Cytavision.Sports.3HD.cy,exact
+CY: CYTAVISION SPORT ᵁᴴᴰ ◉,TS,,,NO GUIDE FOUND
+CY: ERT WORLD (NA),,gr1,ERT.WORLD.gr,exact
+CY: 4E TV,,cy1,4E.cy,exact
+CY: EXTRA CYPRUS,,gr1,EXTRA.gr,exact
+CY: 4E,,cy1,4E.cy,exact
+CY: ERT WORLD,,gr1,ERT.WORLD.gr,exact
+CY: CYTA VIZION SP2 HD,,cy1,Cytavision.Sports.2HD.cy,fuzzy
+CY: RELOAD RADIO,,,,NO GUIDE FOUND
+CY: CABLENET SP1 HD,,greektv,cablenetsports1,fuzzy
+CY: CYTA SPORT 1 HD [LIVE-EVENT],,cy1,Cytavision.Sports.1HD.cy,exact
+CY: CYTA SPORT 2 HD [LIVE-EVENT],,cy1,Cytavision.Sports.2HD.cy,exact
+CY: CABLENET SPORTS 1 HD,,cy1,Cablenet.Sports.1HD.cy,exact
+CY: CABLENET SPORTS 2 HD,,cy1,Cablenet.Sports.2HD.cy,exact
+CY: CYTAVISION SPORTS 1 HD,,cy1,Cytavision.Sports.1HD.cy,exact
+CY: CYTAVISION SPORTS 2 HD,,cy1,Cytavision.Sports.2HD.cy,exact
+CY: CYTAVISION SPORTS 3 HD,,cy1,Cytavision.Sports.3HD.cy,exact
+CY: CYTAVISION SPORTS 4 HD,,cy1,Cytavision.Sports.4HD.cy,exact
+CY: CYTAVISION SPORTS 5 HD,,cy1,Cytavision.Sports.5HD.cy,exact
+CY: CYTAVISION SPORTS 6 HD,,cy1,Cytavision.Sports.6HD.cy,exact
+CY: CYTAVISION SPORTS 7 HD,,cy1,Cytavision.Sports.7HD.cy,exact
+CY: EUROSPORT 1,,greektv,Eurosport1,exact
+CY: EUROSPORT 2,,cy1,Eurosport.2.HD.cy,exact
+CY: DISNEY CHANNEL HD,,cy1,Disney.Channel.cy,exact
+CY: DISNEY JUNIOR HD,,cy1,Disney.Junior.cy,exact
+CY: NICKELODEON HD,,greektv,nickelodeon,exact
+CY: SMILE TV,,cy1,Smile.TV.cy,exact
