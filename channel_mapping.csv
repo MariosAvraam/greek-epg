@@ -264,13 +264,13 @@ GR: JUST MUSIC ᵁᴴᴰ,,,,NO GUIDE FOUND
 GR: PANIK TV ᵁᴴᴰ,,gr1,Panik.TV.gr,exact
 GR: MTV HITS ᵁᴴᴰ,,,,NO GUIDE FOUND
 GR: MTV 00S,,,,NO GUIDE FOUND
-GR: MTV,,greektv,mtv,exact
+GR: MTV,,,,NO GUIDE FOUND
 GR: MAGENTA HISTORY ᵁᴴᴰ ◉,CosmoteHistory.gr,greektv,Magenta History,exact
 GR: DISCOVERY ᵁᴴᴰ ◉,TS,gr1,Discovery.gr,exact
 GR: DISCOVERY ID ᵁᴴᴰ ◉,TS,greektv,InvestigationDiscovery,manual
 GR: CRIME INVESTIGATION ◉,TS,gr1,Crime.+.Investigation.gr,exact
 GR: NATIONAL GEOGRAPHIC ᵁᴴᴰ ◉,NatGeo.gr,gr1,National.Geographic.gr,exact
-GR: NATIONAL GEOGRAPHIC WILD ᵁᴴᴰ ◉,NatGeoWild.gr,gr1,National.Geographic.gr,fuzzy
+GR: NATIONAL GEOGRAPHIC WILD ᵁᴴᴰ ◉,NatGeoWild.gr,greektv,NatGeoWild,manual
 GR: ANIMAL PLANET ᵁᴴᴰ ◉,AnimalPlanet.gr,gr1,Animal.Planet.gr,exact
 GR: HISTORY ᵁᴴᴰ ◉,TS,gr1,The.HISTORY.Channel.HD.gr,exact
 GR: HISTORY 2 ᵁᴴᴰ ◉,TS,,,NO GUIDE FOUND
@@ -440,7 +440,7 @@ GR: DISCOVERY CHANNEL HD,,gr1,Discovery.gr,exact
 GR: FOOD NETWORK HD,,gr1,Food.Network.HD..gr,exact
 GR: HISTORY,,gr1,The.HISTORY.Channel.HD.gr,exact
 GR: NATIONAL GEOGRAPHIC HD,,gr1,National.Geographic.gr,exact
-GR: NATIONAL GEOGRAPHIC WILD HD,,gr1,National.Geographic.gr,fuzzy
+GR: NATIONAL GEOGRAPHIC WILD HD,,greektv,NatGeoWild,manual
 GR: NRG TV,,,,NO GUIDE FOUND
 GR: OTE HISTORY,,greektv,Magenta History,exact
 GR: PLAY TV,,,,NO GUIDE FOUND
